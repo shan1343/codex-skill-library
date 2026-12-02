@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-23",
+  "execution_platform": "Windows",
+  "browser": {
+    "copyButtons": 524,
+    "checks": [
+      "five-pack comparison, contextual rail/purpose current state, native disclosure and actual $ call clipboard",
+      "top/inner query + URL synchronization, reset, empty state, filters + reload, experimental boundary, exact catalog clipboard, Ctrl+K from iframe, skip preserves view",
+      "reference tabs and candidate/popular active state; mobile menu, background inert, Escape/focus restore, navigation close, keyboard focus wrap",
+      "375/768/1440px home/pack/shelves/catalog/reference file routes; Korean file query; 394 records; external runtime requests 0; page errors 0",
+      "two new skills actual clipboard in main/catalog and source link navigation from embedded catalog",
+      "portable source and evidence links"
+    ],
+    "result": "PASS"
+  },
+  "privacy_and_local_links": {
+    "result": "PASS",
+    "calls": 524,
+    "catalog_records": 394,
+    "local_links_checked": 1462,
+    "source_records": 432
+  },
+  "core_source_files_checked_against_pinned_github_trees": 116,
+  "native_ubuntu_runtime": "NOT_RUN",
+  "original_desktop_files_sha256_preserved": true,
+  "review": {
+    "type": "independent fresh-context privacy and documentation review",
+    "reviewer_model": "unknown",
+    "result": "no blocking privacy finding; final browser evidence included"
+  }
+}

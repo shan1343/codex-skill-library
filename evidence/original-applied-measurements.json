@@ -1,0 +1,21 @@
+{
+  "mobile": {
+    "body": 16,
+    "callButtonHeight": 45.796875,
+    "menu": {
+      "width": 44,
+      "height": 44
+    }
+  },
+  "ui-ux-pro-max": {
+    "visible": true,
+    "token": "$ui-ux-pro-max"
+  },
+  "impeccable": {
+    "visible": true,
+    "token": "$impeccable"
+  },
+  "firstResult": "등록 스킬",
+  "count": 394,
+  "newPackResults": 1
+}

@@ -1,0 +1,3222 @@
+[
+  {
+    "id": "source-1",
+    "label": "UI/UX Pro Max",
+    "version": null,
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/04cfb449bd8494811ad63e94172a308fa25a551a",
+    "status": "설치 원본 SHA 확인",
+    "revision": "04cfb449bd8494811ad63e94172a308fa25a551a"
+  },
+  {
+    "id": "source-2",
+    "label": "Impeccable",
+    "version": "4.7.0",
+    "url": "https://github.com/pbakaus/impeccable/tree/5b8c8e56bf3b0d22635f97f41d3777cb5acb9ad5",
+    "status": "설치 원본 SHA 확인",
+    "revision": "5b8c8e56bf3b0d22635f97f41d3777cb5acb9ad5"
+  },
+  {
+    "id": "source-3",
+    "label": "academic-loop · academic-study",
+    "version": "0.1.3",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-4",
+    "label": "academic-loop · academic-class-operator",
+    "version": "0.1.3",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-5",
+    "label": "academic-loop · academic-exam",
+    "version": "0.1.3",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-6",
+    "label": "academic-loop · academic-assignment",
+    "version": "0.1.3",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-7",
+    "label": "Addy Agent Skills · skills/spec-driven-development/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/spec-driven-development/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-8",
+    "label": "Addy Agent Skills · skills/deprecation-and-migration/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/deprecation-and-migration/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-9",
+    "label": "Addy Agent Skills · skills/code-review-and-quality/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/code-review-and-quality/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-10",
+    "label": "Addy Agent Skills · skills/context-engineering/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/context-engineering/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-11",
+    "label": "Addy Agent Skills · skills/code-simplification/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/code-simplification/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-12",
+    "label": "Addy Agent Skills · skills/ci-cd-and-automation/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/ci-cd-and-automation/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-13",
+    "label": "Addy Agent Skills · skills/frontend-ui-engineering/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/frontend-ui-engineering/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-14",
+    "label": "Addy Agent Skills · skills/documentation-and-adrs/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/documentation-and-adrs/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-15",
+    "label": "Addy Agent Skills · skills/source-driven-development/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/source-driven-development/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-16",
+    "label": "Addy Agent Skills · skills/browser-testing-with-devtools/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/browser-testing-with-devtools/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-17",
+    "label": "Addy Agent Skills · skills/interview-me/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/interview-me/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-18",
+    "label": "Addy Agent Skills · skills/test-driven-development/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/test-driven-development/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-19",
+    "label": "Addy Agent Skills · skills/idea-refine/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/idea-refine/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-20",
+    "label": "Addy Agent Skills · skills/api-and-interface-design/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/api-and-interface-design/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-21",
+    "label": "Addy Agent Skills · skills/security-and-hardening/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/security-and-hardening/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-22",
+    "label": "Addy Agent Skills · skills/planning-and-task-breakdown/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/planning-and-task-breakdown/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-23",
+    "label": "Addy Agent Skills · skills/incremental-implementation/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/incremental-implementation/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-24",
+    "label": "Addy Agent Skills · skills/using-agent-skills/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/using-agent-skills/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-25",
+    "label": "Addy Agent Skills · skills/git-workflow-and-versioning/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/git-workflow-and-versioning/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-26",
+    "label": "Addy Agent Skills · skills/observability-and-instrumentation/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/observability-and-instrumentation/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-27",
+    "label": "Addy Agent Skills · skills/debugging-and-error-recovery/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/debugging-and-error-recovery/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-28",
+    "label": "Addy Agent Skills · skills/shipping-and-launch/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/shipping-and-launch/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-29",
+    "label": "Addy Agent Skills · skills/performance-optimization/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/performance-optimization/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-30",
+    "label": "Addy Agent Skills · skills/constraint-driven-development/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/constraint-driven-development/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-31",
+    "label": "Addy Agent Skills · skills/doubt-driven-development/SKILL.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/doubt-driven-development/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-32",
+    "label": "chatcut-desktop · video-gen",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-33",
+    "label": "chatcut-desktop · known-errors",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-34",
+    "label": "chatcut-desktop · product-help",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-35",
+    "label": "chatcut-desktop · chatcut-plugin-basics",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-36",
+    "label": "chatcut-desktop · asset-import",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-37",
+    "label": "chatcut-desktop · export",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-38",
+    "label": "chatcut-desktop · transcription",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-39",
+    "label": "chatcut-desktop · widget-forms",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-40",
+    "label": "chatcut-desktop · voice",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-41",
+    "label": "chatcut-desktop · digital-human",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-42",
+    "label": "chatcut-desktop · multicam-sync",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-43",
+    "label": "chatcut-desktop · create-motion-graphics",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-44",
+    "label": "chatcut-desktop · video-translation",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-45",
+    "label": "chatcut-desktop · music",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-46",
+    "label": "chatcut-desktop · shader-gen",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-47",
+    "label": "chatcut-desktop · talking-head-guide",
+    "version": "1.10.14",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-48",
+    "label": "codex-security · propose-security-hardening",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-49",
+    "label": "codex-security · fix-finding",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-50",
+    "label": "codex-security · attack-path-analysis",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-51",
+    "label": "codex-security · track-findings",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-52",
+    "label": "codex-security · verify-fix",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-53",
+    "label": "codex-security · validation",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-54",
+    "label": "codex-security · finding-discovery",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-55",
+    "label": "codex-security · assess-patch-risk",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-56",
+    "label": "codex-security · deep-security-scan",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-57",
+    "label": "codex-security · security-scan",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-58",
+    "label": "codex-security · define-security-policy",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-59",
+    "label": "codex-security · threat-model",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-60",
+    "label": "codex-security · triage-finding",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-61",
+    "label": "codex-security · vulnerability-writeup",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-62",
+    "label": "codex-security · security-diff-scan",
+    "version": "0.1.32",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-63",
+    "label": "app-6a4df46ad864819185a140122a0f835d · translation-rules",
+    "version": "1.0.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-64",
+    "label": "discovery-dam · discovery-dam",
+    "version": "0.1.3",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-65",
+    "label": "discovery-dam · last30days-community",
+    "version": "0.1.3",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-66",
+    "label": "app-69ea4ed2cf7c8191b742ef3622479ddd · Search",
+    "version": "4.0.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-67",
+    "label": "figma · figma-use-figjam",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-68",
+    "label": "figma · figma-code-connect",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-69",
+    "label": "figma · figma-generate-diagram",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-70",
+    "label": "figma · figma-generate-library",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-71",
+    "label": "figma · figma-design-to-code",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-72",
+    "label": "figma · figma-spec",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-73",
+    "label": "figma · figma-create-new-file",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-74",
+    "label": "figma · figma-generative-plugins",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-75",
+    "label": "figma · figma-shaders",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-76",
+    "label": "figma · figma-use-slides",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-77",
+    "label": "figma · figma-implement-motion",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-78",
+    "label": "figma · figma-use",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-79",
+    "label": "figma · figma-use-motion",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-80",
+    "label": "figma · figma-swiftui",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-81",
+    "label": "figma · figma-generate-design",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-82",
+    "label": "figma · figma-code-workflows",
+    "version": "16.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-83",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · get-started",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-84",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · business-contact-research",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-85",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · design",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-86",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · brand-identity",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-87",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · seo-audit",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-88",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · firecrawl",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-89",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · firecrawl-deep-research",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-90",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · find-leads",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-91",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · enrich-lead",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-92",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · read-docs",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-93",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · fantasy-sports",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-94",
+    "label": "app-6a314a73f8ac819195b0d55e36b9c609 · job-postings",
+    "version": "2.7.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-95",
+    "label": "google-drive · google-drive-comments",
+    "version": "0.1.22",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-96",
+    "label": "google-drive · google-drive",
+    "version": "0.1.22",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-97",
+    "label": "google-drive · google-docs",
+    "version": "0.1.22",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-98",
+    "label": "google-drive · google-sheets",
+    "version": "0.1.22",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-99",
+    "label": "google-drive · google-slides",
+    "version": "0.1.22",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-100",
+    "label": "Matt Pocock · skills/engineering/research/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/research/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-101",
+    "label": "Matt Pocock · skills/in-progress/claude-handoff/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/in-progress/claude-handoff/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-102",
+    "label": "Matt Pocock · skills/misc/git-guardrails-claude-code/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/misc/git-guardrails-claude-code/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-103",
+    "label": "Matt Pocock · skills/misc/setup-pre-commit/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/misc/setup-pre-commit/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-104",
+    "label": "Matt Pocock · skills/engineering/ask-matt/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/ask-matt/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-105",
+    "label": "Matt Pocock · skills/engineering/setup-matt-pocock-skills/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-106",
+    "label": "Matt Pocock · skills/in-progress/setup-ts-deep-modules/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/in-progress/setup-ts-deep-modules/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-107",
+    "label": "Matt Pocock · skills/misc/scaffold-exercises/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/misc/scaffold-exercises/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-108",
+    "label": "Matt Pocock · skills/engineering/improve-codebase-architecture/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/improve-codebase-architecture/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-109",
+    "label": "Matt Pocock · skills/in-progress/writing-fragments/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/in-progress/writing-fragments/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-110",
+    "label": "Matt Pocock · skills/engineering/code-review/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/code-review/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-111",
+    "label": "Matt Pocock · skills/productivity/to-questionnaire/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/to-questionnaire/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-112",
+    "label": "Matt Pocock · skills/productivity/handoff/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/handoff/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-113",
+    "label": "Matt Pocock · skills/engineering/implement-spec/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/implement-spec/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-114",
+    "label": "Matt Pocock · skills/engineering/implement/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/implement/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-115",
+    "label": "Matt Pocock · skills/productivity/grill-me/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/grill-me/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-116",
+    "label": "Matt Pocock · skills/in-progress/loop-me/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/in-progress/loop-me/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-117",
+    "label": "Matt Pocock · skills/engineering/pr/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/pr/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-118",
+    "label": "Matt Pocock · skills/engineering/diagnosing-bugs/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/diagnosing-bugs/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-119",
+    "label": "Matt Pocock · skills/engineering/wizard/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/wizard/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-120",
+    "label": "Matt Pocock · skills/engineering/prototype/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/prototype/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-121",
+    "label": "Matt Pocock · skills/engineering/retro/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/retro/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-122",
+    "label": "Matt Pocock · skills/engineering/to-tickets/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/to-tickets/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-123",
+    "label": "Matt Pocock · skills/productivity/writing-for-agents/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/writing-for-agents/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-124",
+    "label": "Matt Pocock · skills/productivity/teach/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/teach/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-125",
+    "label": "Matt Pocock · skills/engineering/domain-modeling/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/domain-modeling/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-126",
+    "label": "Matt Pocock · skills/in-progress/writing-shape/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/in-progress/writing-shape/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-127",
+    "label": "Matt Pocock · skills/productivity/grilling/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/grilling/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-128",
+    "label": "Matt Pocock · skills/engineering/to-spec/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/to-spec/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-129",
+    "label": "Matt Pocock · skills/engineering/triage/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/triage/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-130",
+    "label": "Matt Pocock · skills/engineering/codebase-design/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/codebase-design/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-131",
+    "label": "Matt Pocock · skills/in-progress/chief-of-staff/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/in-progress/chief-of-staff/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-132",
+    "label": "Matt Pocock · skills/productivity/wait-what/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/wait-what/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-133",
+    "label": "Matt Pocock · skills/engineering/grill-with-docs/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/grill-with-docs/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-134",
+    "label": "Matt Pocock · skills/engineering/wayfinder/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/wayfinder/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-135",
+    "label": "Matt Pocock · skills/misc/migrate-to-shoehorn/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/misc/migrate-to-shoehorn/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-136",
+    "label": "Matt Pocock · skills/in-progress/writing-beats/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/in-progress/writing-beats/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-137",
+    "label": "Matt Pocock · skills/engineering/tdd/SKILL.md",
+    "version": "1.3.1",
+    "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/tdd/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  {
+    "id": "source-138",
+    "label": "nvidia · nvidia-skill-finder",
+    "version": "1.4.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-139",
+    "label": "openai-developers · openai-api-troubleshooting",
+    "version": "1.3.6",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-140",
+    "label": "openai-developers · openai-platform-api-key",
+    "version": "1.3.6",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-141",
+    "label": "openai-developers · devday-guide",
+    "version": "1.3.6",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-142",
+    "label": "openai-developers · agents",
+    "version": "1.3.6",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-143",
+    "label": "pdf · pdf",
+    "version": "26.1017.22136",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-144",
+    "label": "pages · manage-schedules",
+    "version": "0.1.23",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-145",
+    "label": "pages · organize-space",
+    "version": "0.1.23",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-146",
+    "label": "pages · maintain-space",
+    "version": "0.1.23",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-147",
+    "label": "pages · write-page",
+    "version": "0.1.23",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-148",
+    "label": "Superpowers · using-superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-149",
+    "label": "Superpowers · systematic-debugging",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-150",
+    "label": "Superpowers · finishing-a-development-branch",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-151",
+    "label": "Superpowers · subagent-driven-development",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-152",
+    "label": "Superpowers · brainstorming",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-153",
+    "label": "Superpowers · using-git-worktrees",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-154",
+    "label": "Superpowers · writing-plans",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-155",
+    "label": "Superpowers · requesting-code-review",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-156",
+    "label": "Superpowers · dispatching-parallel-agents",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-157",
+    "label": "Superpowers · receiving-code-review",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-158",
+    "label": "Superpowers · writing-skills",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-159",
+    "label": "Superpowers · diagnosing-superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-160",
+    "label": "Superpowers · test-driven-development",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-161",
+    "label": "Superpowers · executing-plans",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-162",
+    "label": "vercel · ai-sdk",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-163",
+    "label": "vercel · build-agents",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-164",
+    "label": "vercel · react-best-practices",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-165",
+    "label": "vercel · vercel-agent",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-166",
+    "label": "vercel · ai-gateway",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-167",
+    "label": "vercel · cdn-caching",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-168",
+    "label": "vercel · domains",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-169",
+    "label": "vercel · vercel-firewall",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-170",
+    "label": "vercel · deployments-cicd",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-171",
+    "label": "vercel · queues",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-172",
+    "label": "vercel · custom-metrics",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-173",
+    "label": "vercel · vercel-functions",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-174",
+    "label": "vercel · runtime-cache",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-175",
+    "label": "vercel · vercel-storage",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-176",
+    "label": "vercel · auth",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-177",
+    "label": "vercel · bootstrap",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-178",
+    "label": "vercel · vercel-connect",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-179",
+    "label": "vercel · marketplace",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-180",
+    "label": "vercel · knowledge-update",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-181",
+    "label": "vercel · env-vars",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-182",
+    "label": "vercel · eve",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-183",
+    "label": "vercel · vercel-sandbox",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-184",
+    "label": "vercel · flags-sdk",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-185",
+    "label": "vercel · vercel-cli",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-186",
+    "label": "vercel · create-a-backend",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-187",
+    "label": "vercel · access-protected-vercel-deployment",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-188",
+    "label": "vercel · chat-sdk",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-189",
+    "label": "vercel · microfrontends",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-190",
+    "label": "vercel · routing-middleware",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-191",
+    "label": "vercel · is-agentic",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-192",
+    "label": "vercel · workflow",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-193",
+    "label": "vercel · vercel-services",
+    "version": "0.54.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-194",
+    "label": "LLM Wiki",
+    "version": "0.25.1",
+    "url": "https://github.com/nvk/llm-wiki",
+    "status": "호스트 배포 버전. 개인 수정본과 upstream 동일성 미확인."
+  },
+  {
+    "id": "source-195",
+    "label": "LLM Wiki",
+    "version": "0.25.1",
+    "url": "https://github.com/nvk/llm-wiki",
+    "status": "호스트 배포 버전. 개인 수정본과 upstream 동일성 미확인."
+  },
+  {
+    "id": "source-196",
+    "label": "zotero · zotero",
+    "version": "0.1.2",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-197",
+    "label": "gstack · make-pdf",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-198",
+    "label": "gstack · plan-devex-review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-199",
+    "label": "gstack · ios-qa",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-200",
+    "label": "gstack · setup-gbrain",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-201",
+    "label": "gstack · gstack",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-202",
+    "label": "gstack · gstack-learn",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-203",
+    "label": "gstack · learn",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-204",
+    "label": "gstack · codex",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-205",
+    "label": "gstack · setup-browser-cookies",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-206",
+    "label": "gstack · ios-clean",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-207",
+    "label": "gstack · test-audit",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-208",
+    "label": "gstack · devex-review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-209",
+    "label": "gstack · gstack-ship",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-210",
+    "label": "gstack · ship",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-211",
+    "label": "gstack · gstack-skillify",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-212",
+    "label": "gstack · skillify",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-213",
+    "label": "gstack · gstack-autoplan",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-214",
+    "label": "gstack · autoplan",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-215",
+    "label": "gstack · deslop-shared-libs",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-216",
+    "label": "gstack · gstack-qa",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-217",
+    "label": "gstack · qa",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-218",
+    "label": "gstack · plan-eng-review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-219",
+    "label": "gstack · plan-design-review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-220",
+    "label": "gstack · pair-agent",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-221",
+    "label": "gstack · landing-report",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-222",
+    "label": "gstack · benchmark-models",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-223",
+    "label": "gstack · document-release",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-224",
+    "label": "gstack · spec",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-225",
+    "label": "gstack · gstack-office-hours",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-226",
+    "label": "gstack · office-hours",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-227",
+    "label": "gstack · setup-deploy",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-228",
+    "label": "gstack · canary",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-229",
+    "label": "gstack · land-and-deploy",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-230",
+    "label": "gstack · open-gstack-browser",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-231",
+    "label": "gstack · ios-sync",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-232",
+    "label": "gstack · design-shotgun",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-233",
+    "label": "gstack · design-html",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-234",
+    "label": "gstack · qa-only",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-235",
+    "label": "gstack · ios-fix",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-236",
+    "label": "gstack · ios-design-review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-237",
+    "label": "gstack · gstack-retro",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-238",
+    "label": "gstack · retro",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-239",
+    "label": "gstack · gstack-review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-240",
+    "label": "gstack · review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-241",
+    "label": "gstack · design-review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-242",
+    "label": "gstack · gstack-upgrade",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-243",
+    "label": "gstack · gstack-upgrade",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-244",
+    "label": "gstack · document-generate",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-245",
+    "label": "gstack · benchmark",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-246",
+    "label": "gstack · careful",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-247",
+    "label": "gstack · guard",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-248",
+    "label": "gstack · scrape",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-249",
+    "label": "gstack · gstack-context-save",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-250",
+    "label": "gstack · context-save",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-251",
+    "label": "gstack · gstack-context-restore",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-252",
+    "label": "gstack · context-restore",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-253",
+    "label": "gstack · plan-ceo-review",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-254",
+    "label": "gstack · design-consultation",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-255",
+    "label": "gstack · cso",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-256",
+    "label": "gstack · gstack-investigate",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-257",
+    "label": "gstack · investigate",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-258",
+    "label": "gstack · unfreeze",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-259",
+    "label": "gstack · plan-tune",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-260",
+    "label": "gstack · sync-gbrain",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-261",
+    "label": "gstack · diagram",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-262",
+    "label": "gstack · freeze",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-263",
+    "label": "gstack · eval-plan",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-264",
+    "label": "gstack · health",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-265",
+    "label": "gstack · gstack-browse",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-266",
+    "label": "gstack · browse",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-267",
+    "label": "pstack · skills/typescript-best-practices/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/typescript-best-practices/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-268",
+    "label": "pstack · skills/poteto-mode/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/poteto-mode/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-269",
+    "label": "pstack · skills/setup-pstack/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/setup-pstack/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-270",
+    "label": "pstack · skills/poteto-help/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/poteto-help/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-271",
+    "label": "pstack · skills/automate-me/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/automate-me/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-272",
+    "label": "pstack · skills/principle-sequence-verifiable-units/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-273",
+    "label": "pstack · skills/principle-outcome-oriented-execution/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-274",
+    "label": "pstack · skills/unslop/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/unslop/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-275",
+    "label": "pstack · skills/recall/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/recall/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-276",
+    "label": "pstack · skills/show-me-your-work/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/show-me-your-work/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-277",
+    "label": "pstack · skills/principle-exhaust-the-design-space/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-278",
+    "label": "pstack · skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-279",
+    "label": "pstack · skills/principle-separate-before-serializing-shared-state/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-280",
+    "label": "pstack · skills/principle-never-block-on-the-human/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-never-block-on-the-human/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-281",
+    "label": "pstack · skills/figure-it-out/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/figure-it-out/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-282",
+    "label": "pstack · skills/principle-guard-the-context-window/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-guard-the-context-window/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-283",
+    "label": "pstack · skills/principle-build-the-lever/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-build-the-lever/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-284",
+    "label": "pstack · skills/principle-model-the-domain/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-model-the-domain/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-285",
+    "label": "pstack · skills/principle-encode-lessons-in-structure/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-286",
+    "label": "pstack · skills/correct/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/correct/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-287",
+    "label": "pstack · skills/make-bot-ui/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/make-bot-ui/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-288",
+    "label": "pstack · skills/sharpen/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/sharpen/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-289",
+    "label": "pstack · skills/blast-radius/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/blast-radius/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-290",
+    "label": "pstack · skills/principle-type-system-discipline/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-type-system-discipline/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-291",
+    "label": "pstack · skills/architect/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/architect/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-292",
+    "label": "pstack 원본 참고",
+    "version": null,
+    "url": "https://github.com/cursor/plugins/tree/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack",
+    "status": "고정 공개 원본"
+  },
+  {
+    "id": "source-293",
+    "label": "pstack · skills/ketchup/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/ketchup/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-294",
+    "label": "pstack · skills/principle-redesign-from-first-principles/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-295",
+    "label": "pstack · skills/interrogate/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/interrogate/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-296",
+    "label": "pstack · skills/why/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/why/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-297",
+    "label": "pstack · skills/benchmark-checklist/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/benchmark-checklist/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-298",
+    "label": "pstack · skills/reflect/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/reflect/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-299",
+    "label": "pstack · skills/principle-explain-the-number/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-explain-the-number/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-300",
+    "label": "pstack · skills/principle-boundary-discipline/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-boundary-discipline/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-301",
+    "label": "pstack · skills/principle-prove-it-works/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-prove-it-works/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-302",
+    "label": "pstack · skills/principle-attack-the-premise/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-attack-the-premise/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-303",
+    "label": "pstack · skills/swarm/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/swarm/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-304",
+    "label": "pstack · skills/arena/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/arena/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-305",
+    "label": "pstack · skills/in-your-own-words/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/in-your-own-words/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-306",
+    "label": "pstack · skills/principle-minimize-reader-load/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-minimize-reader-load/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-307",
+    "label": "pstack · skills/teach/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/teach/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-308",
+    "label": "pstack · skills/principle-laziness-protocol/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-laziness-protocol/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-309",
+    "label": "pstack · skills/tdd/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/tdd/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-310",
+    "label": "pstack · skills/principle-foundational-thinking/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-foundational-thinking/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-311",
+    "label": "pstack · skills/no-comments/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/no-comments/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-312",
+    "label": "pstack · skills/principle-make-operations-idempotent/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-313",
+    "label": "pstack · skills/bro/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/bro/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-314",
+    "label": "pstack · skills/technical-writing/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/technical-writing/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-315",
+    "label": "pstack · skills/principle-fix-root-causes/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-fix-root-causes/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-316",
+    "label": "pstack · skills/principle-subtract-before-you-add/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-317",
+    "label": "pstack · skills/how/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/how/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-318",
+    "label": "pstack · skills/principle-experience-first/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-experience-first/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-319",
+    "label": "pstack · skills/principle-test-behavior-not-implementation/SKILL.md",
+    "version": "0.15.29",
+    "url": "https://github.com/cursor/plugins/blob/a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "a66a8931c2dd71f1ed6abf6a52b1898a9f389ae4"
+  },
+  {
+    "id": "source-320",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-get-started",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-321",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-next-video-planner",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-322",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-new-upload-review",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-323",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-shorts-inspiration",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-324",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-competitor-watchlist",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-325",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-retention-analysis",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-326",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-comment-insights",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-327",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-video-ideas",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-328",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-trend-radar",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-329",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-packaging-studio",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-330",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-channel-audit",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-331",
+    "label": "app-69dd11f3e50c8191b1ca48d03cf7e2ad · vidiq-packaging-comparison",
+    "version": "9.0.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-332",
+    "label": ".system/imagegen",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-333",
+    "label": ".system/skill-creator",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-334",
+    "label": ".system/skill-installer",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-335",
+    "label": ".system/openai-docs",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-336",
+    "label": "orca-cli",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-337",
+    "label": "orchestration",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-338",
+    "label": "artifact-template-shape",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-339",
+    "label": "frontend-design",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-340",
+    "label": "scientific-critical-thinking",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-341",
+    "label": "record-and-replay",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-342",
+    "label": "multi-source-search",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-343",
+    "label": "community-research",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-344",
+    "label": ".system/review-agent",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-345",
+    "label": "humanizer",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-346",
+    "label": "zotero-cli",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-347",
+    "label": "deep-research",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-348",
+    "label": "academic-paper-review",
+    "version": null,
+    "url": null,
+    "status": "개인·별도 설치 스킬. 본문과 기기 경로는 배포하지 않음. 공개 출처 미확인."
+  },
+  {
+    "id": "source-349",
+    "label": "write-like-me · write-like-me",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-350",
+    "label": "documents · documents",
+    "version": "26.1017.22136",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-351",
+    "label": "presentations · presentations",
+    "version": "26.1017.22136",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-352",
+    "label": "sites · sites-remix",
+    "version": "1.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-353",
+    "label": "sites · sites",
+    "version": "1.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-354",
+    "label": "spreadsheets · spreadsheets",
+    "version": "26.1017.22136",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-355",
+    "label": "spreadsheets · excel-live-control",
+    "version": "26.1017.22136",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-356",
+    "label": "visualize · visualize",
+    "version": "1.0.55",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-357",
+    "label": "work-pets · create-pet",
+    "version": "0.1.6",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-358",
+    "label": "work-pets · pets",
+    "version": "0.1.6",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-359",
+    "label": "work-pets · update-pet",
+    "version": "0.1.6",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-360",
+    "label": "openai-templates · artifact-template-minimal-letterhead",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-361",
+    "label": "openai-templates · artifact-template-design-report",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-362",
+    "label": "openai-templates · artifact-template-simple-light-mode",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-363",
+    "label": "openai-templates · artifact-template-legal-memorandum",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-364",
+    "label": "openai-templates · artifact-template-business-review",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-365",
+    "label": "openai-templates · artifact-template-system-design",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-366",
+    "label": "openai-templates · artifact-template-market-trends-report",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-367",
+    "label": "openai-templates · artifact-template-experiment-analysis",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-368",
+    "label": "openai-templates · artifact-template-simple-dark-mode",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-369",
+    "label": "openai-templates · artifact-template-sales-pipeline",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-370",
+    "label": "openai-templates · artifact-template-operating-calendar",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-371",
+    "label": "openai-templates · artifact-template-financial-budget",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-372",
+    "label": "openai-templates · artifact-template-three-statement-forecast",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-373",
+    "label": "openai-templates · artifact-template-strategy-memorandum",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-374",
+    "label": "openai-templates · artifact-template-operating-review",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-375",
+    "label": "openai-templates · artifact-template-analytics-dashboard",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-376",
+    "label": "openai-templates · artifact-template-investment-committee-memo",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-377",
+    "label": "openai-templates · artifact-template-team-alignment",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-378",
+    "label": "openai-templates · artifact-template-project-kickoff",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-379",
+    "label": "openai-templates · artifact-template-project-tracker",
+    "version": "0.1.1",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-380",
+    "label": "computer-use · computer-use",
+    "version": "26.1016.61520",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-381",
+    "label": "cloud-environment · runtime",
+    "version": "0.1.2",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-382",
+    "label": "template-creator · template-creator",
+    "version": "26.1017.22136",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-383",
+    "label": "plugin-management · plugin-management",
+    "version": "0.1.0",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-384",
+    "label": "plugin-creator · create-plugin",
+    "version": "0.1.28",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-385",
+    "label": "plugin-creator · update-plugin",
+    "version": "0.1.28",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-386",
+    "label": "plugin-creator · prepare-plugin-submission",
+    "version": "0.1.28",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-387",
+    "label": "plugin-creator · starter-workflow",
+    "version": "0.1.28",
+    "url": null,
+    "status": "호스트 배포본. 공개 파일 주소 미확인; 기기별 목록에서 원본을 확인하세요."
+  },
+  {
+    "id": "source-388",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-389",
+    "label": "Addy Agent Skills · references/definition-of-done.md",
+    "version": "0.6.13",
+    "url": "https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/references/definition-of-done.md",
+    "status": "고정 원본 리비전. 설치 호스트에서의 현재 노출 여부는 별도.",
+    "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  {
+    "id": "source-390",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-391",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-392",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-393",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-394",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-395",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-396",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-397",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-398",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-399",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-400",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-401",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-402",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-403",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-404",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-405",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-406",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-407",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-408",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-409",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-410",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-411",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-412",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-413",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-414",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-415",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-416",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-417",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-418",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-419",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-420",
+    "label": "Superpowers · superpowers",
+    "version": "6.4.2",
+    "url": "https://github.com/obra/superpowers",
+    "status": "호스트 배포 버전만 확인. 공개 upstream과 설치 파일의 동일 SHA는 미확인."
+  },
+  {
+    "id": "source-421",
+    "label": "gstack · gstack",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-422",
+    "label": "gstack · gstack",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-423",
+    "label": "gstack · reports",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-424",
+    "label": "gstack · reports",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-425",
+    "label": "gstack · reports",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-426",
+    "label": "gstack · reports",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-427",
+    "label": "gstack · reports",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-428",
+    "label": "gstack · gstack",
+    "version": "1.91.15.0",
+    "url": "https://github.com/garrytan/gstack/tree/74512c20a7aca72e722d46bcc6b3954c1677d9ee",
+    "status": "팩의 고정 원본. 로컬 생성/수정본과 개별 파일 동일성은 미확인.",
+    "revision": "74512c20a7aca72e722d46bcc6b3954c1677d9ee"
+  },
+  {
+    "id": "source-429",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-430",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-431",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  },
+  {
+    "id": "source-432",
+    "label": "기기별 자료",
+    "version": null,
+    "url": null,
+    "status": "공개 원본 미확인. 기기의 스킬 목록과 원본을 직접 확인하세요."
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "codex-skill-library",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portable Korean Codex skill library and bounded verification",
+  "scripts": {
+    "verify:browser": "node tools/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

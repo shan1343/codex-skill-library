@@ -1,0 +1,10 @@
+{
+  "copyButtons": 524,
+  "checks": [
+    "five-pack comparison, contextual rail/purpose current state, native disclosure and actual $ call clipboard",
+    "top/inner query + URL synchronization, reset, empty state, filters + reload, experimental boundary, exact catalog clipboard, Ctrl+K from iframe, skip preserves view",
+    "reference tabs and candidate/popular active state; mobile menu, background inert, Escape/focus restore, navigation close, keyboard focus wrap",
+    "375/768/1440px home/pack/shelves/catalog/reference file routes; Korean file query; 394 records; external runtime requests 0; page errors 0"
+  ],
+  "result": "PASS"
+}
