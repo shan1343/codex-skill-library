@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Club Events Example//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e4@club-events.example.invalid
+DTSTAMP:20261025T000000Z
+DTSTART:20261107T010000Z
+DTEND:20261107T023000Z
+SUMMARY:주말 산책 모임
+LOCATION:가상 중앙광장
+DESCRIPTION:합성 자료 · 직접 제작 사례. 함께 천천히 걸으
+ 며 관심사를 나누는 합성 모임입니다. 실제 집결 장소나
+  모집 안내가 아닙니다.
+END:VEVENT
+END:VCALENDAR

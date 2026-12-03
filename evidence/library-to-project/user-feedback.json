@@ -1,0 +1,7 @@
+{
+  "date": "2026-10-25",
+  "initial": "후보 차이가 약해 선택하기 어렵다",
+  "change": "후보를 시작·첫결과·사용자결정·다음작업 네 항목으로 구성; direct fit와 대안 구분; 긴 실행조건 접기",
+  "recheck": "이제 차이와 선택 근거가 읽힌다",
+  "scope": "User judgment of pack-comparison clarity only; not a study of all user outcomes"
+}

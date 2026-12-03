@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Club Events Example//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e5@club-events.example.invalid
+DTSTAMP:20261025T000000Z
+DTSTART:20261111T100000Z
+DTEND:20261111T113000Z
+SUMMARY:화면과 키보드 점검
+LOCATION:온라인 실습실
+DESCRIPTION:합성 자료 · 직접 제작 사례. 작은 화면과 키보
+ 드로 웹페이지를 이용하며 접근성을 살펴보는 합성 실
+ 습입니다.
+END:VEVENT
+END:VCALENDAR

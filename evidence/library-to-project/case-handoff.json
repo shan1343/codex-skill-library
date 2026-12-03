@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-25",
+  "source": "actual generated library UI",
+  "selectedPack": "addy",
+  "reason": "작은 사용 흐름을 구현하고 확인한다는 선호와 Addy의 원문 절차가 맞아 직접 선택",
+  "conditions": {
+    "work": "web",
+    "state": "new",
+    "preference": "small",
+    "environment": "windows"
+  },
+  "candidates": "Addy Agent Skills\n\n조건과 실행 환경 확인 필요\n\n현재 조건과 맞는 부분\n선택한 진행 선호: 작은 결과부터 확인\n범위를 정리하고 작은 사용 흐름을 구현·검증하는 절차가 있습니다.\n먼저 확인할 내용\n선택한 환경의 실제 도구·호스트 지원과 스킬 제공 여부를 확인해야 합니다.\n\n근거: A1/A2/A3 · 원문 대조 기록\n\n첫 진입: 아직 정하지 못한 목적·사용자·범위를 한 질문씩 확인합니다. 이미 명세가 있는 작업은 기존 기록을 읽고 해당 단계에서 이어갑니다.\n\n이 팩 선택\n절차 자세히 보기\nMatt Pocock\n\n조건과 실행 환경 확인 필요\n\n현재 조건과 맞는 부분\n선택한 진행 선호: 작은 결과부터 확인\n질문으로 결정과 요구를 구체화하는 진입이 있습니다.\n먼저 확인할 내용\n선택한 환경의 실제 도구·호스트 지원과 스킬 제공 여부를 확인해야 합니다.\nengineering 스킬 사용 전 저장소 설정과 수동 진입 조건을 확인합니다.\n\n근거: M1/M2/M3/M4 · 원문 대조 기록\n\n첫 진입: 수동 라우터 ask-matt의 제공 여부를 먼저 확인합니다. 프로젝트 디렉터리가 있으면 기록을 남기는 질문 경로, 없으면 대화 질문 경로로 분기합니다.\n\n이 팩 선택\n절차 자세히 보기\nSuperpowers\n\n조건과 실행 환경 확인 필요\n\n현재 조건과 맞는 부분\n선택한 진행 선호: 작은 결과부터 확인\n설계 합의와 실행 계획을 분리하는 절차가 있습니다.\n먼저 확인할 내용\n선택한 환경의 실제 도구·호스트 지원과 스킬 제공 여부를 확인해야 합니다.\n\n근거: S1/S2/S3 · 원문 대조 기록\n\n첫 진입: 현재 프로젝트를 확인하고 요구와 대안을 질문으로 좁힌 뒤 설계를 검토합니다.\n\n이 팩 선택\n절차 자세히 보기",
+  "output": "examples/club-events/START-FROM-LIBRARY.md",
+  "sha256": "d7ab96cb91dec27b030dbd52d00df777d9abf50258b5427e0768419de5937883",
+  "account": "Current Codex execution; Edu authentication not established",
+  "scope": "Our direct case, not an external student study"
+}

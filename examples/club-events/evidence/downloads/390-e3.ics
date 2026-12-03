@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Club Events Example//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e3@club-events.example.invalid
+DTSTAMP:20261025T000000Z
+DTSTART:20261106T083000Z
+DTEND:20261106T100000Z
+SUMMARY:작은 프로젝트 발표
+LOCATION:가상 발표실 B
+DESCRIPTION:합성 자료 · 직접 제작 사례. 작은 제작 결과와 
+ 시도하며 배운 점을 서로 소개하는 합성 발표 행사입니
+ 다.
+END:VEVENT
+END:VCALENDAR

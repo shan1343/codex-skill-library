@@ -1,0 +1,160 @@
+{
+  "reviewer": "gpt-6.1-sol inherited; effort unverified",
+  "scope": "independent local Chromium synthetic-case review",
+  "timezone": "America/Los_Angeles",
+  "sourceExpectations": "manually transcribed BRIEF values and independently converted UTC timestamps",
+  "widths": [
+    {
+      "width": 390,
+      "count": 6,
+      "allVisibleFieldsMatched": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "width": 1280,
+      "count": 6,
+      "allVisibleFieldsMatched": true,
+      "noHorizontalOverflow": true
+    }
+  ],
+  "downloads": [
+    {
+      "width": 390,
+      "id": "e1",
+      "filename": "e1.ics",
+      "utcStart": "20261102T090000Z",
+      "utcEnd": "20261102T100000Z",
+      "matched": true
+    },
+    {
+      "width": 390,
+      "id": "e2",
+      "filename": "e2.ics",
+      "utcStart": "20261104T100000Z",
+      "utcEnd": "20261104T120000Z",
+      "matched": true
+    },
+    {
+      "width": 390,
+      "id": "e3",
+      "filename": "e3.ics",
+      "utcStart": "20261106T083000Z",
+      "utcEnd": "20261106T100000Z",
+      "matched": true
+    },
+    {
+      "width": 390,
+      "id": "e4",
+      "filename": "e4.ics",
+      "utcStart": "20261107T010000Z",
+      "utcEnd": "20261107T023000Z",
+      "matched": true
+    },
+    {
+      "width": 390,
+      "id": "e5",
+      "filename": "e5.ics",
+      "utcStart": "20261111T100000Z",
+      "utcEnd": "20261111T113000Z",
+      "matched": true
+    },
+    {
+      "width": 390,
+      "id": "e6",
+      "filename": "e6.ics",
+      "utcStart": "20261113T090000Z",
+      "utcEnd": "20261113T103000Z",
+      "matched": true
+    },
+    {
+      "width": 1280,
+      "id": "e1",
+      "filename": "e1.ics",
+      "utcStart": "20261102T090000Z",
+      "utcEnd": "20261102T100000Z",
+      "matched": true
+    },
+    {
+      "width": 1280,
+      "id": "e2",
+      "filename": "e2.ics",
+      "utcStart": "20261104T100000Z",
+      "utcEnd": "20261104T120000Z",
+      "matched": true
+    },
+    {
+      "width": 1280,
+      "id": "e3",
+      "filename": "e3.ics",
+      "utcStart": "20261106T083000Z",
+      "utcEnd": "20261106T100000Z",
+      "matched": true
+    },
+    {
+      "width": 1280,
+      "id": "e4",
+      "filename": "e4.ics",
+      "utcStart": "20261107T010000Z",
+      "utcEnd": "20261107T023000Z",
+      "matched": true
+    },
+    {
+      "width": 1280,
+      "id": "e5",
+      "filename": "e5.ics",
+      "utcStart": "20261111T100000Z",
+      "utcEnd": "20261111T113000Z",
+      "matched": true
+    },
+    {
+      "width": 1280,
+      "id": "e6",
+      "filename": "e6.ics",
+      "utcStart": "20261113T090000Z",
+      "utcEnd": "20261113T103000Z",
+      "matched": true
+    }
+  ],
+  "requests": [
+    "LOOPBACK/",
+    "LOOPBACK/styles.css",
+    "LOOPBACK/events.js",
+    "LOOPBACK/app.js",
+    "LOOPBACK/",
+    "LOOPBACK/styles.css",
+    "LOOPBACK/events.js",
+    "LOOPBACK/app.js",
+    "LOOPBACK/",
+    "LOOPBACK/styles.css",
+    "LOOPBACK/events.js",
+    "LOOPBACK/app.js",
+    "LOOPBACK/",
+    "LOOPBACK/styles.css",
+    "LOOPBACK/events.js",
+    "LOOPBACK/app.js"
+  ],
+  "errors": [],
+  "focusChecks": [
+    {
+      "width": 390,
+      "skipLink": true,
+      "spaceFilter": true,
+      "modalForwardWrap": true,
+      "modalReverseWrap": true,
+      "keyboardDownload": true,
+      "enterCloseRestore": true,
+      "escapeRestoreForAllSix": true
+    },
+    {
+      "width": 1280,
+      "skipLink": true,
+      "spaceFilter": true,
+      "modalForwardWrap": true,
+      "modalReverseWrap": true,
+      "keyboardDownload": true,
+      "enterCloseRestore": true,
+      "escapeRestoreForAllSix": true
+    }
+  ],
+  "serverClosed": true
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="합성 행사 6건으로 만든 동아리 행사 안내 직접 제작 사례">
+  <title>함께할 11월 · 동아리 행사 안내</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="events.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#events">행사 목록으로 바로 가기</a>
+  <header class="page-header">
+    <div class="header-inner">
+      <p class="eyebrow">동아리 행사 안내 · 2026</p>
+      <h1>함께할 11월</h1>
+      <p class="intro">관심 있는 행사를 살펴보고, 내 캘린더에 담아 두세요.</p>
+      <p class="case-label">합성 자료 · 직접 제작 사례</p>
+    </div>
+  </header>
+  <main id="events" tabindex="-1">
+    <section aria-labelledby="list-heading">
+      <div class="section-heading"><h2 id="list-heading">행사 일정</h2><p>모든 시간은 한국시간 (UTC+09:00)</p></div>
+      <div class="filters" role="group" aria-label="행사 유형">
+        <button type="button" aria-pressed="true" data-filter="전체">전체</button>
+        <button type="button" aria-pressed="false" data-filter="모임">모임</button>
+        <button type="button" aria-pressed="false" data-filter="워크숍">워크숍</button>
+        <button type="button" aria-pressed="false" data-filter="발표">발표</button>
+      </div>
+      <p id="result-count" role="status" class="result-count"></p>
+      <ul id="event-list" class="event-list" aria-label="행사 목록"></ul>
+      <p id="empty-state" hidden>이 유형의 행사가 없습니다. 다른 유형을 골라 주세요.</p>
+      <noscript><p>행사 목록을 보려면 브라우저의 JavaScript를 켜 주세요.</p></noscript>
+    </section>
+  </main>
+  <footer><p>이 페이지의 행사·장소·설명은 모두 합성입니다. 실제 모집이나 참가 신청을 받지 않습니다.</p><p>일정 파일을 받으면 사용하는 캘린더 앱에서 직접 가져올 수 있습니다.</p></footer>
+  <dialog id="event-detail" aria-labelledby="detail-title" aria-describedby="detail-description">
+    <div class="detail-top"><p class="eyebrow">행사 상세</p><button id="close-detail" type="button" autofocus>닫기</button></div>
+    <div class="detail-body">
+      <p data-type class="event-type"></p><h2 id="detail-title"></h2>
+      <dl><dt>시작</dt><dd><time data-start></time></dd><dt>종료</dt><dd><time data-end></time></dd><dt>장소</dt><dd data-location></dd></dl>
+      <p class="timezone-note">한국시간 · Asia/Seoul (UTC+09:00)</p>
+      <p id="detail-description"></p>
+      <div class="download-area"><button id="download-calendar" class="primary" type="button">일정 파일 받기 (.ics)</button><p>캘린더 앱에서 가져올 수 있는 파일입니다. 참가 신청은 진행되지 않습니다.</p><p id="download-status" role="status"></p></div>
+    </div>
+  </dialog>
+</body>
+</html>

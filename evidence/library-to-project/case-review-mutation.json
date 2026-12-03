@@ -1,0 +1,15 @@
+{
+  "scope": "reviewer test sensitivity; source file unchanged",
+  "target": "examples/club-events/events.js",
+  "mutation": "filter predicate OR becomes AND",
+  "method": "isolated child Module compilation in memory; no source-file edit",
+  "mutatedExit": 1,
+  "mutatedPassed": 8,
+  "mutatedFailed": 4,
+  "cleanExit": 0,
+  "cleanPassed": 12,
+  "cleanFailed": 0,
+  "sha256Before": "c7279c05f0a2fb0064caf111e0ba817c392857c3fe71e3a2c4614d744c164271",
+  "sha256After": "c7279c05f0a2fb0064caf111e0ba817c392857c3fe71e3a2c4614d744c164271",
+  "unchanged": true
+}

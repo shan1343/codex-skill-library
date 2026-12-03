@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Club Events Example//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e2@club-events.example.invalid
+DTSTAMP:20261025T000000Z
+DTSTART:20261104T100000Z
+DTEND:20261104T120000Z
+SUMMARY:함께 만드는 웹페이지
+LOCATION:온라인 실습실
+DESCRIPTION:합성 자료 · 직접 제작 사례. 작은 웹페이지를 
+ 함께 만들어 보는 합성 실습입니다. 개인 노트북으로 참
+ 여하는 상황을 가정했습니다.
+END:VEVENT
+END:VCALENDAR

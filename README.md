@@ -6,7 +6,7 @@
 
 **[안내서 열기](https://shan1343.github.io/codex-skill-library/)** · [텍스트로 읽기](docs/library.md)
 
-![하려는 일로 스킬을 검색하고, 설명을 펼친 뒤 호출문을 복사하는 화면](docs/images/demo.gif)
+![스킬 라이브러리 첫 화면. 다섯 팩의 작업 흐름과 단계별 안내가 보인다](docs/images/home.png)
 
 ## 3단계로 쓰기
 

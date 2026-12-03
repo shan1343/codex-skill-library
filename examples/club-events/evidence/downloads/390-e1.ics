@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Club Events Example//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e1@club-events.example.invalid
+DTSTAMP:20261025T000000Z
+DTSTART:20261102T090000Z
+DTEND:20261102T100000Z
+SUMMARY:새 학기 활동 설명회
+LOCATION:학생회관 가상 세미나실 A
+DESCRIPTION:합성 자료 · 직접 제작 사례. 이번 학기에 함께
+ 할 활동을 살펴보고 관심 있는 주제를 이야기하는 합성 
+ 행사입니다.
+END:VEVENT
+END:VCALENDAR

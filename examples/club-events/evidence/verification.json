@@ -1,0 +1,141 @@
+{
+  "scope": "synthetic direct-build case; Windows Chromium; no Edu verification",
+  "browserTimezone": "America/Los_Angeles",
+  "mode": "loopback only",
+  "widths": [
+    {
+      "width": 390,
+      "initialCount": 6,
+      "filters": "pass",
+      "allDetailFields": "pass",
+      "keyboardAndFocus": "pass",
+      "overflow": "none",
+      "textResize200Percent": "list and detail pass"
+    },
+    {
+      "width": 1280,
+      "initialCount": 6,
+      "filters": "pass",
+      "allDetailFields": "pass",
+      "keyboardAndFocus": "pass",
+      "overflow": "none",
+      "textResize200Percent": "list and detail pass"
+    },
+    {
+      "width": 320,
+      "initialCount": 6,
+      "filters": "pass",
+      "allDetailFields": "pass",
+      "keyboardAndFocus": "pass",
+      "overflow": "none",
+      "textResize200Percent": "list and detail pass"
+    },
+    {
+      "width": 768,
+      "initialCount": 6,
+      "filters": "pass",
+      "allDetailFields": "pass",
+      "keyboardAndFocus": "pass",
+      "overflow": "none",
+      "textResize200Percent": "list and detail pass"
+    },
+    {
+      "width": 1024,
+      "initialCount": 6,
+      "filters": "pass",
+      "allDetailFields": "pass",
+      "keyboardAndFocus": "pass",
+      "overflow": "none",
+      "textResize200Percent": "list and detail pass"
+    },
+    {
+      "width": 1440,
+      "initialCount": 6,
+      "filters": "pass",
+      "allDetailFields": "pass",
+      "keyboardAndFocus": "pass",
+      "overflow": "none",
+      "textResize200Percent": "list and detail pass"
+    }
+  ],
+  "downloads": [
+    {
+      "width": 390,
+      "id": "e1",
+      "path": "downloads/390-e1.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 390,
+      "id": "e2",
+      "path": "downloads/390-e2.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 390,
+      "id": "e3",
+      "path": "downloads/390-e3.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 390,
+      "id": "e4",
+      "path": "downloads/390-e4.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 390,
+      "id": "e5",
+      "path": "downloads/390-e5.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 390,
+      "id": "e6",
+      "path": "downloads/390-e6.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 1280,
+      "id": "e1",
+      "path": "downloads/1280-e1.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 1280,
+      "id": "e2",
+      "path": "downloads/1280-e2.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 1280,
+      "id": "e3",
+      "path": "downloads/1280-e3.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 1280,
+      "id": "e4",
+      "path": "downloads/1280-e4.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 1280,
+      "id": "e5",
+      "path": "downloads/1280-e5.ics",
+      "matchedBrief": true
+    },
+    {
+      "width": 1280,
+      "id": "e6",
+      "path": "downloads/1280-e6.ics",
+      "matchedBrief": true
+    }
+  ],
+  "externalRequests": [],
+  "consoleErrors": [],
+  "axeViolations": [],
+  "status": "PASS",
+  "units": "12 passed; zero skipped",
+  "browser": "151.0.7922.34"
+}
